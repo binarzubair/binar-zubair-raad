@@ -4,6 +4,9 @@ First-year Software and Informatics Engineering student at Salahaddin University
 ## Skills
 • cisco packet tracer (basic)
 - basic networking ( IP Addressing)
+- github
+- email communation
+- google drive
 
 ## Contact
 - Email: binarzubair30@gmail.com
