@@ -6,5 +6,5 @@ First-year Software and Informatics Engineering student at Salahaddin University
 - basic networking ( IP Addressing)
 
 ## Contact
-- Email: binarzubair@gmail.com
+- Email: binarzubair30@gmail.com
 - LinkedIn: https://www.linkedin.com/in/binarse-undefined-6a8a60457/
