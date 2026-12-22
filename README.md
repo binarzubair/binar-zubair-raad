@@ -10,4 +10,4 @@ First-year Software and Informatics Engineering student at Salahaddin University
 
 ## Contact
 - Email: binarzubair30@gmail.com
-- LinkedIn: https://www.linkedin.com/in/binarse-undefined-6a8a60457/
+- LinkedIn: https://www.linkedin.com/in/binar-zubair-raad/
